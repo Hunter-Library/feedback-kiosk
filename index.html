@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sentiment Kiosk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<script src="onButtonClick.js"></script>
+
+<div class="container">
+  <div class="box top"><h1>How Did We Do?</h1></div>
+  <div class="box middle">
+    <img src="SmileyFaces/veryBad.svg" alt="Upset smiley face" class="smiley-button inactive" onclick="onSmileyClick(this)"/>
+    <img src="SmileyFaces/bad.svg" alt="Mildly upset smiley face" class="smiley-button inactive" onclick="onSmileyClick(this)"/>
+    <img src="SmileyFaces/neutral.svg" alt="Neutral smiley face" class="smiley-button inactive" onclick="onSmileyClick(this)"/>
+    <img src="SmileyFaces/good.svg" alt="Happy smiley face" class="smiley-button inactive" onclick="onSmileyClick(this)"/>
+    <img src="SmileyFaces/veryGood.svg" alt="Very happy smiley face" class="smiley-button inactive" onclick="onSmileyClick(this)"/>
+  </div>
+  <div class="box bottom"><button class="submit-btn disabled" type="submit">Submit</button></div>
+</div>
+

@@ -1,0 +1,32 @@
+
+function onSmileyClick(smiley){
+    console.log("Smiley clicked: " + smiley);
+
+    if(smiley.classList.contains('selected')){
+        console.log("Smiley already selected, deselecting: " + smiley);
+        smiley.classList.remove('selected');
+        adjustSubmitButtonState(false);
+        return;
+    }
+
+    disableSmileyButtons();
+    smiley.classList.add('selected');
+    adjustSubmitButtonState(true);
+}
+
+function disableSmileyButtons() {
+    const smileyButtons = document.querySelectorAll('.smiley-button');
+    smileyButtons.forEach(button => {
+        button.classList.add('disabled');
+        button.classList.remove('selected');
+    });
+}
+
+function adjustSubmitButtonState(isSelected) {
+    const submitButton = document.querySelector('.submit-btn');
+    if (isSelected) {
+        submitButton.classList.remove('disabled');
+    } else {
+        submitButton.classList.add('disabled');
+    }
+}

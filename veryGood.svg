@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 200 200"
+   version="1.1"
+   id="svg3"
+   sodipodi:docname="veryGood.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3" />
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4707821"
+     inkscape:cx="-13.598207"
+     inkscape:cy="83.28902"
+     inkscape:window-width="1920"
+     inkscape:window-height="1022"
+     inkscape:window-x="3432"
+     inkscape:window-y="30"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg3" />
+  <circle
+     cx="100"
+     cy="100"
+     r="96"
+     fill="#239B56"
+     id="circle1" />
+  <circle
+     cx="68"
+     cy="75"
+     r="7"
+     fill="white"
+     id="circle2" />
+  <circle
+     cx="132"
+     cy="75"
+     r="7"
+     fill="white"
+     id="circle3" />
+  <path
+     d="M45 105 Q100 175 155 105"
+     fill="none"
+     stroke="white"
+     stroke-width="12"
+     stroke-linecap="round"
+     id="path3" />
+</svg>
