@@ -29,12 +29,20 @@
 
   .box, .middle {
       display: flex;
-      gap: 20px; 
+      gap: 85px;
+  }
+
+  .middle div {
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
   }
 
   .middle img {
     flex: 1;          
-    min-width: 0;     
+    width: 197px;     
     height: 197px;    
     object-fit: cover;
     transition: transform 0.2s ease, filter 0.2s ease, outline 0.2s ease;
@@ -45,7 +53,12 @@
     transform: scale(1.15);
   }
 
-  .submit-btn{
+  .middle h3 {
+    font-size: 14px;
+    font-family: 'Open Sans', sans-serif;
+  }
+
+  .submit-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
