@@ -41,6 +41,6 @@ function onSubmitClick() {
 }
 
 function updateSpreadsheet(feedback) {
-    const scriptURL = "https://script.google.com/macros/s/AKfycbxCItqCTCdIBQCH5FNZT8bpeRMjhA2lOobP90t7rGV0TFMI5s7-nNzUlRhxpnslfhKGMw/exec";
+    const scriptURL = "";
     // TODO: Add code to send data to the Google Apps Script endpoint
 }
