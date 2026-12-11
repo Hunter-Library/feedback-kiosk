@@ -34,13 +34,42 @@ function adjustSubmitButtonState(isSelected) {
 function onSubmitClick() {
     console.log("Submit button clicked.");
 
+    const dateTime = new Date().toISOString();
+
     const selectedSmiley = document.querySelector('.smiley-button.selected');
     if (selectedSmiley) {
-        updateSpreadsheet(selectedSmiley.getAttribute('rating'));
+        updateSpreadsheet(selectedSmiley.getAttribute('rating').toString(), dateTime);
     }
 }
 
-function updateSpreadsheet(feedback) {
-    const scriptURL = "";
-    // TODO: Add code to send data to the Google Apps Script endpoint
+async function fetchSharepointReqDigest() {
+    const response = await fetch(
+        "http://catamountwcu-my.sharepoint.com/personal/tcadams_wcu_edu/_api/contextinfo",
+        {
+            method: "POST",
+            headers: {
+                "Accept": "application/json;odata=verbose"
+            }
+        }
+    );
+
+    const data = await response.json();
+
+    const digest = data.d.GetContextWebInformation.FormDigestValue;
+
+    return(digest);
+}
+
+function updateSpreadsheet(rating, dateTime) {
+    fetch("http://catamountwcu-my.sharepoint.com/personal/tcadams_wcu_edu/_api/web/lists/GetByTitle('Hunter Library Satisfaction Survey')", {
+        method: "POST",
+        headers: {
+            "X-HTTP-Method":"MERGE",
+            "accept": "application/json;odata=verbose",
+            "content-type": "application/json;odata=verbose",
+            "X-RequestDigest": fetchSharepointReqDigest(),
+            "IF-MATCH": "*"
+        },
+        body: JSON.stringify({ '__metadata': { 'type': 'SP.List' }, 'Title': 'New title', 'Rating': rating, 'Date/Time': dateTime }),
+    });
 }
