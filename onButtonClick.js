@@ -34,13 +34,25 @@ function adjustSubmitButtonState(isSelected) {
 function onSubmitClick() {
     console.log("Submit button clicked.");
 
+    dateTime = new Date().toISOString();
+
     const selectedSmiley = document.querySelector('.smiley-button.selected');
     if (selectedSmiley) {
-        updateSpreadsheet(selectedSmiley.getAttribute('rating'));
+        updateSpreadsheet(selectedSmiley.getAttribute('rating'), dateTime);
     }
 }
 
-function updateSpreadsheet(feedback) {
+async function updateSpreadsheet(rating, dateTime) {
     const scriptURL = "";
-    // TODO: Add code to send data to the Google Apps Script endpoint
+
+    const data = {
+        rating: rating,
+        dateTime: dateTime
+    };
+
+    await fetch(scriptURL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: new URLSearchParams(data)
+    });
 }
