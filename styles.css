@@ -29,7 +29,7 @@
 
   .box, .middle {
       display: flex;
-      gap: 85px;
+      gap: 70px;
   }
 
   .middle div {
@@ -54,7 +54,7 @@
   }
 
   .middle h3 {
-    font-size: 14px;
+    font-size: 16px;
     font-family: 'Open Sans', sans-serif;
   }
 
