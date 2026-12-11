@@ -56,4 +56,5 @@ async function updateSpreadsheet(rating, dateTime) {
         mode: 'no-cors',
         body: new URLSearchParams(data)
     });
+    location.reload();
 }
