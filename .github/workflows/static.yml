@@ -29,7 +29,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url }} || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     if: ${{ github.event.pull_request.merged }}
     steps:
