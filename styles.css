@@ -42,14 +42,14 @@
 
   .middle img {
     flex: 1;          
-    width: 197px;     
-    height: 197px;    
+    width: 197px;
+    height: 197px;
     object-fit: cover;
     transition: transform 0.2s ease, filter 0.2s ease, outline 0.2s ease;
     filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.3));
   }
 
-  .middle img.selected{
+  .smiley:has(img.selected) {
     transform: scale(1.15);
   }
 
