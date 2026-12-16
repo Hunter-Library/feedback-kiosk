@@ -44,7 +44,7 @@ function onSubmitClick() {
 }
 
 async function updateSpreadsheet(rating, dateTime) {
-    const scriptURL = "";
+    const scriptURL = "MACRO_URL";
 
     const data = {
         rating: rating,
