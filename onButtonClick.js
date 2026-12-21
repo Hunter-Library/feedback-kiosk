@@ -51,6 +51,8 @@ async function updateSpreadsheet(rating, dateTime) {
         dateTime: dateTime
     };
 
+    document.getElementById('middle-page').innerHTML = "<h2>Your response has been submitted. Thank you!</h2>";
+
     await fetch(scriptURL, {
         method: 'POST',
         mode: 'no-cors',
